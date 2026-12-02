@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0680-valid-palindrome-ii) |
 | [0824-goat-latin](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0824-goat-latin) |
 | [1021-remove-outermost-parentheses](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1021-remove-outermost-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1408-string-matching-in-an-array](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1408-string-matching-in-an-array) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [1927-sum-game](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1927-sum-game) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0729-my-calendar-i](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0729-my-calendar-i) |
 | [0875-koko-eating-bananas](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0875-koko-eating-bananas) |
 | [1095-find-in-mountain-array](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1095-find-in-mountain-array) |
+| [1202-smallest-string-with-swaps](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1408-string-matching-in-an-array](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1408-string-matching-in-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0169-majority-element) |
 | [0264-ugly-number-ii](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0264-ugly-number-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0560-subarray-sum-equals-k) |
+| [1202-smallest-string-with-swaps](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1748-sum-of-unique-elements](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1748-sum-of-unique-elements) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -171,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0169-majority-element) |
 | [0414-third-maximum-number](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0414-third-maximum-number) |
+| [1202-smallest-string-with-swaps](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3731-find-missing-elements](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/3731-find-missing-elements) |
@@ -236,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0098-validate-binary-search-tree) |
 | [0547-number-of-provinces](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0547-number-of-provinces) |
+| [1202-smallest-string-with-swaps](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -273,10 +278,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0547-number-of-provinces) |
+| [1202-smallest-string-with-swaps](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
 ## Union-Find
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0547-number-of-provinces) |
+| [1202-smallest-string-with-swaps](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
 ## Graph Theory
 |  |
 | ------- |
