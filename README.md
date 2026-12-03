@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0043-multiply-strings) |
 | [0263-ugly-number](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0264-ugly-number-ii) |
+| [0507-perfect-number](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0507-perfect-number) |
 | [1201-ugly-number-iii](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1201-ugly-number-iii) |
 | [1927-sum-game](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1927-sum-game) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
