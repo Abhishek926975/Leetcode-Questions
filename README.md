@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0013-roman-to-integer) |
 | [0043-multiply-strings](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0043-multiply-strings) |
+| [0202-happy-number](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0264-ugly-number-ii) |
 | [0507-perfect-number](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0507-perfect-number) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0143-reorder-list) |
 | [0151-reverse-words-in-a-string](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0160-intersection-of-two-linked-lists) |
+| [0202-happy-number](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0234-palindrome-linked-list) |
 | [0392-is-subsequence](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0680-valid-palindrome-ii) |
@@ -163,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0202-happy-number) |
 | [0264-ugly-number-ii](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0264-ugly-number-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0560-subarray-sum-equals-k) |
 | [1202-smallest-string-with-swaps](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
@@ -210,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0202-happy-number) |
 ## Enumeration
 |  |
 | ------- |
