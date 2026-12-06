@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-find-the-highest-altitude](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1732-find-the-highest-altitude) |
 | [1748-sum-of-unique-elements](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1748-sum-of-unique-elements) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1848-minimum-distance-to-the-target-element) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/2097-valid-arrangement-of-pairs) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/3731-find-missing-elements) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/3875-construct-uniform-parity-array-i) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0547-number-of-provinces) |
 | [1202-smallest-string-with-swaps](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/2097-valid-arrangement-of-pairs) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -299,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0547-number-of-provinces](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0547-number-of-provinces) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/2097-valid-arrangement-of-pairs) |
 ## Topological Sort
 |  |
 | ------- |
@@ -307,4 +310,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
