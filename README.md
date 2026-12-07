@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0263-ugly-number) |
 | [0264-ugly-number-ii](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0264-ugly-number-ii) |
+| [0441-arranging-coins](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0441-arranging-coins) |
 | [0507-perfect-number](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0507-perfect-number) |
 | [1201-ugly-number-iii](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1201-ugly-number-iii) |
 | [1927-sum-game](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1927-sum-game) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0441-arranging-coins](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0441-arranging-coins) |
 | [0729-my-calendar-i](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0729-my-calendar-i) |
 | [0875-koko-eating-bananas](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0875-koko-eating-bananas) |
 | [1095-find-in-mountain-array](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1095-find-in-mountain-array) |
