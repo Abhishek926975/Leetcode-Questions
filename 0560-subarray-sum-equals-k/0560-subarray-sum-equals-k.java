@@ -27,28 +27,47 @@ class Solution {
         //Optimal Appraoch Using Prefix sum 
 
 
-        int n=nums.length;
+        // int n=nums.length;
 
-        int[] prefixSum= new int[n];
+        // int[] prefixSum= new int[n];
 
-        prefixSum[0]= nums[0];
+        // prefixSum[0]= nums[0];
 
-        for(int i=1;i<n;i++){
-            prefixSum[i] = prefixSum[i -1  ]  + nums[i ] ;
-        }
+        // for(int i=1;i<n;i++){
+        //     prefixSum[i] = prefixSum[i -1  ]  + nums[i ] ;
+        // }
 
-        int count = 0;
+        // int count = 0;
 
-        for(int i =0;i<n;i++){
+        // for(int i =0;i<n;i++){
             
-            for(int j=0;j<=i;j++){
-                int sum  = (j==0) ? prefixSum[i] : prefixSum[i] - prefixSum[j - 1];
-                if(sum==k) count ++;
-            }
+        //     for(int j=0;j<=i;j++){
+        //         int sum  = (j==0) ? prefixSum[i] : prefixSum[i] - prefixSum[j - 1];
+        //         if(sum==k) count ++;
+        //     }
+        // }
+
+
+
+        // return count;
+
+
+        //Using the Hashmap
+        int n= nums.length;
+        HashMap < Integer, Integer> count =new HashMap<>();
+        count.put(0, 1);
+
+        int isrunningsum=0;
+        int result=0;
+
+        for(int i=0;i<n;i++){
+
+            isrunningsum+= nums[i];
+
+            result += count.getOrDefault(isrunningsum -k, 0 );
+
+            count.put(isrunningsum, count.getOrDefault(isrunningsum, 0 ) + 1);
         }
-
-
-
-        return count;
+        return result;
     }
 }
