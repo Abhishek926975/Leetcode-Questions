@@ -1,23 +1,54 @@
 class Solution {
     public int subarraySum(int[] nums, int k) {
-        
+
+        //Brute Force Opproach
+
+        // int n = nums.length;
+
+        // int count = 0;
+        // for (int i = 0; i < n; i++) {
+
+        //     int sum = 0;
+        //     for (int j = i; j < n; j++) {
+
+        //         sum += nums[j];
+
+        //         if (sum == k) {
+        //             count++;
+        //         }
+
+        //     }
+        // }
+        // return count;
+
+        //TC: O(n*n);
+        //SC: O(1);
+
+        //Optimal Appraoch Using Prefix sum 
+
+
         int n=nums.length;
-  
-    int count=0;
-    for(int i=0;i<n;i++){
-      
-          int sum=0;
-      for(int j=i;j<n;j++){
 
-            sum+=nums[j];
-       
+        int[] prefixSum= new int[n];
 
-        if(sum==k){
-            count++;
+        prefixSum[0]= nums[0];
+
+        for(int i=1;i<n;i++){
+            prefixSum[i] = prefixSum[i -1  ]  + nums[i ] ;
         }
 
-    }
-    }
-    return count;
+        int count = 0;
+
+        for(int i =0;i<n;i++){
+            
+            for(int j=0;j<=i;j++){
+                int sum  = (j==0) ? prefixSum[i] : prefixSum[i] - prefixSum[j - 1];
+                if(sum==k) count ++;
+            }
+        }
+
+
+
+        return count;
     }
 }
