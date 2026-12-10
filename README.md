@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0027-remove-element) |
 | [0169-majority-element](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0189-rotate-array) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0027-remove-element) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0015-3sum) |
 | [0169-majority-element](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0169-majority-element) |
 | [0414-third-maximum-number](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0414-third-maximum-number) |
 | [1202-smallest-string-with-swaps](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
