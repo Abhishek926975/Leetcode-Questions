@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0015-3sum) |
 | [0027-remove-element](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0027-remove-element) |
+| [0078-subsets](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0078-subsets) |
 | [0169-majority-element](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0189-rotate-array) |
 | [0303-range-sum-query-immutable](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0303-range-sum-query-immutable) |
@@ -351,4 +352,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0881-boats-to-save-people) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
