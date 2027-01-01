@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0278-first-bad-version) |
 | [0441-arranging-coins](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0441-arranging-coins) |
 | [0729-my-calendar-i](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0729-my-calendar-i) |
 | [0875-koko-eating-bananas](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0875-koko-eating-bananas) |
@@ -261,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0278-first-bad-version) |
 | [1095-find-in-mountain-array](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1095-find-in-mountain-array) |
 ## Ternary Search
 |  |
