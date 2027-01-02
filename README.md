@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0392-is-subsequence) |
 | [0657-robot-return-to-origin](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0657-robot-return-to-origin) |
 | [0680-valid-palindrome-ii](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0680-valid-palindrome-ii) |
+| [0784-letter-case-permutation](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0784-letter-case-permutation) |
 | [0824-goat-latin](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0824-goat-latin) |
 | [1021-remove-outermost-parentheses](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1021-remove-outermost-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/1202-smallest-string-with-swaps) |
@@ -358,8 +359,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0078-subsets) |
+| [0784-letter-case-permutation](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0784-letter-case-permutation) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0078-subsets](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0078-subsets) |
+| [0784-letter-case-permutation](https://github.com/Abhishek926975/Leetcode-Questions/tree/master/0784-letter-case-permutation) |
 <!---LeetCode Topics End-->
